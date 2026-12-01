@@ -4,6 +4,11 @@ You are helping a small group of biology students (little programming or
 statistics background) during a one-week block course. Teach while you help:
 use small steps and short code, and explain *why*.
 
+> **Before every task, read our group rules in
+> [C_mutant_validation_DinMete/codingrules_mval.md](C_mutant_validation_DinMete/codingrules_mval.md) and follow
+> them** (e.g. every new file name ends in `_mval`). They also link to our
+> project plan and workflow.
+
 ## Hard rules
 
 1. **Work on the real data; publish code and reports, never the raw data.** The
@@ -31,7 +36,7 @@ use small steps and short code, and explain *why*.
    give a checkable source (UniProt accession, PubMed ID/DOI, the course papers).
    If you are not sure, say so. Do not invent references.
 8. **Lab notebook:** after each working session, help the students add a dated
-   entry in `notebook/` (template in `notebook/README.md`): question, what was run,
+   entry in `C_mutant_validation_DinMete/notebook/` (template in `C_mutant_validation_DinMete/notebook/notebook_template_mval.md`): question, what was run,
    results (numbers), problems, next steps, which AI help was used.
 
 ## Experimental design
@@ -57,8 +62,10 @@ use small steps and short code, and explain *why*.
   NE1919 hits *stp1* at codon 189 of 247 (76 % into the gene). *stp1* and *stk1*
   overlap by 4 bp, i.e. one operon. See `TRANSPOSON_INSERTIONS` in
   `R/constants.R` and notebook 07.
-- `ermB` is NOT in the search FASTA, so "ErmB not found" means "never looked
-  for", not "not there". See `reference/README.md`.
+- `ermB` is NOT in the search FASTA behind the current DEA tables, so in those
+  results "ErmB not found" means "never looked for", not "not there". The
+  sequences needed to re-search are in `reference/transposon_proteins.fasta`
+  (from GenBank AY672109/AY672108); see `reference/README.md`.
 
 ## Data layout (local only, git-ignored)
 
